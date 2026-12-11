@@ -1,9 +1,10 @@
 ---
+
 name: portfolio-web
 description: >-
-  Portfolio web app conventions for apps/web. Use when changing Home page
-  sections, theme wiring, generated GitHub/Substack data, usernames, fetch
-  scripts, or portfolio constants.
+Portfolio web app conventions for apps/web. Use when changing Home page
+sections, theme wiring, generated GitHub/Substack data, usernames, fetch
+scripts, or portfolio constants.
 ---
 
 # Portfolio web (`apps/web`)
@@ -24,11 +25,11 @@ description: >-
 
 ## Content sources
 
-| Kind | Source |
-| --- | --- |
+| Kind                | Source                                                        |
+| ------------------- | ------------------------------------------------------------- |
 | Copy / social links | `constants/portfolio.constants.ts` + channel `*.constants.ts` |
-| Usernames | `assets/usernames.json` |
-| Projects / articles | `assets/data/*.generated.json` via fetch scripts |
+| Usernames           | `assets/usernames.json`                                       |
+| Projects / articles | `assets/data/*.generated.json` via fetch scripts              |
 
 Never hand-edit generated JSON. Keep asserts in `utils/assertGeneratedPortfolioData.mjs` aligned with `parseGeneratedPortfolioData.ts`.
 

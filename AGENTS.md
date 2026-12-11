@@ -11,18 +11,18 @@ Dean Grant’s portfolio monorepo. Prefer this file, then [`.agents/`](.agents/)
 
 ## Scripts
 
-| Script | Purpose |
-| --- | --- |
-| `pnpm dev` | Fetch generated data, then Vite dev server |
-| `pnpm build` | Fetch, typecheck (`tsc --noEmit`), Vite production build |
-| `pnpm preview` | Preview production build |
-| `pnpm check` / `pnpm exec biome ci` | Biome check / CI mode |
-| `pnpm run typecheck` | `tsc --noEmit` for `web` |
-| `pnpm run doctor:changed` | React Doctor regression vs base branch |
-| `pnpm run doctor:full` | Full React Doctor scan |
-| `pnpm --filter web fetch:projects` | Refresh GitHub projects JSON |
-| `pnpm --filter web fetch:articles` | Refresh Substack articles JSON |
-| `pnpm lint:lockfile` | Frozen lockfile install check |
+| Script                              | Purpose                                                  |
+| ----------------------------------- | -------------------------------------------------------- |
+| `pnpm dev`                          | Fetch generated data, then Vite dev server               |
+| `pnpm build`                        | Fetch, typecheck (`tsc --noEmit`), Vite production build |
+| `pnpm preview`                      | Preview production build                                 |
+| `pnpm check` / `pnpm exec biome ci` | Biome check / CI mode                                    |
+| `pnpm run typecheck`                | `tsc --noEmit` for `web`                                 |
+| `pnpm run doctor:changed`           | React Doctor regression vs base branch                   |
+| `pnpm run doctor:full`              | Full React Doctor scan                                   |
+| `pnpm --filter web fetch:projects`  | Refresh GitHub projects JSON                             |
+| `pnpm --filter web fetch:articles`  | Refresh Substack articles JSON                           |
+| `pnpm lint:lockfile`                | Frozen lockfile install check                            |
 
 Optional fetch env: `GITHUB_TOKEN`, `GITHUB_USERNAME`, `SUBSTACK_USERNAME`.
 
@@ -42,13 +42,13 @@ Do **not** create empty unused layers (`patterns/`, `containers/`, `routes/`, `s
 High-level system design: [`.agents/docs/ARCHITECTURE.md`](.agents/docs/ARCHITECTURE.md).
 Visual design system: [`.agents/docs/DESIGN.md`](.agents/docs/DESIGN.md).
 
-| Kind | Path |
-| --- | --- |
-| Docs | [`.agents/docs/`](.agents/docs/) |
-| Rules | [`.agents/rules/`](.agents/rules/) |
+| Kind     | Path                                     |
+| -------- | ---------------------------------------- |
+| Docs     | [`.agents/docs/`](.agents/docs/)         |
+| Rules    | [`.agents/rules/`](.agents/rules/)       |
 | Commands | [`.agents/commands/`](.agents/commands/) |
-| Hooks | [`.agents/hooks/`](.agents/hooks/) |
-| Skills | [`.agents/skills/`](.agents/skills/) |
+| Hooks    | [`.agents/hooks/`](.agents/hooks/)       |
+| Skills   | [`.agents/skills/`](.agents/skills/)     |
 
 Cursor discovery shims:
 

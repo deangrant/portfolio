@@ -1,4 +1,5 @@
 ---
+
 name: react-doctor
 description: Use when finishing a feature, fixing a bug, before committing React code, or when the user types `/doctor`, asks to scan, triage, or clean up React diagnostics. Covers lint, accessibility, bundle size, architecture. Includes a regression check and a full local-triage workflow that fetches the canonical playbook.
 ---
@@ -88,11 +89,11 @@ follow it.
 
 ## Scripts
 
-| Script | Command | Purpose |
-| ------ | ------- | ------- |
-| `doctor:changed` | `pnpm run doctor:changed` | Regression check after React edits (default) |
-| `doctor:full` | `pnpm run doctor:full` | Full codebase scan |
-| `doctor` | `pnpm run doctor …` | Passthrough for ad-hoc flags and `rules` subcommands |
+| Script           | Command                   | Purpose                                              |
+| ---------------- | ------------------------- | ---------------------------------------------------- |
+| `doctor:changed` | `pnpm run doctor:changed` | Regression check after React edits (default)         |
+| `doctor:full`    | `pnpm run doctor:full`    | Full codebase scan                                   |
+| `doctor`         | `pnpm run doctor …`       | Passthrough for ad-hoc flags and `rules` subcommands |
 
 Passthrough examples (append flags directly — do not use `--` before flags):
 
@@ -105,17 +106,17 @@ pnpm run doctor --score
 
 Passed via `doctor:changed`, `doctor:full`, or `pnpm run doctor` with flags:
 
-| Flag | Purpose |
-| ---- | ------- |
-| `.` | Scan current directory |
-| `--verbose` | Show affected files and line numbers per rule |
-| `--yes` | Skip prompts; scan all workspace projects |
-| `--scope changed` | Only report issues introduced vs the base branch (default: full) |
-| `--scope lines` | Only report issues on the changed lines |
-| `--base <ref>` | Base git ref for `changed` / `lines` scope (auto-detected when omitted) |
-| `--score` | Output only the numeric score |
-| `--no-score` | Suppress score output |
-| `--blocking none` | Keep the hook advisory / non-blocking |
+| Flag              | Purpose                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| `.`               | Scan current directory                                                  |
+| `--verbose`       | Show affected files and line numbers per rule                           |
+| `--yes`           | Skip prompts; scan all workspace projects                               |
+| `--scope changed` | Only report issues introduced vs the base branch (default: full)        |
+| `--scope lines`   | Only report issues on the changed lines                                 |
+| `--base <ref>`    | Base git ref for `changed` / `lines` scope (auto-detected when omitted) |
+| `--score`         | Output only the numeric score                                           |
+| `--no-score`      | Suppress score output                                                   |
+| `--blocking none` | Keep the hook advisory / non-blocking                                   |
 
 ## Cursor hook
 

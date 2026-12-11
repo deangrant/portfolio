@@ -1,142 +1,143 @@
 ---
+
 version: alpha
 name: Portfolio
 description: >-
-  Neutral dark-first personal portfolio with light theme support, Sora
-  typography, flat bordered surfaces, and calm fade-up section entrances.
+Neutral dark-first personal portfolio with light theme support, Sora
+typography, flat bordered surfaces, and calm fade-up section entrances.
 colors:
-  bg: "#0a0a0a"
-  fg: "#f5f5f5"
-  muted: "#a3a3a3"
-  border: "#262626"
-  surface: "#111111"
-  hover: "#1a1a1a"
-  focus: "#e5e5e5"
-  bg-light: "#fafafa"
-  fg-light: "#0a0a0a"
-  muted-light: "#525252"
-  border-light: "#e5e5e5"
-  surface-light: "#ffffff"
-  hover-light: "#f0f0f0"
-  focus-light: "#171717"
+bg: "#0a0a0a"
+fg: "#f5f5f5"
+muted: "#a3a3a3"
+border: "#262626"
+surface: "#111111"
+hover: "#1a1a1a"
+focus: "#e5e5e5"
+bg-light: "#fafafa"
+fg-light: "#0a0a0a"
+muted-light: "#525252"
+border-light: "#e5e5e5"
+surface-light: "#ffffff"
+hover-light: "#f0f0f0"
+focus-light: "#171717"
 typography:
-  body:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 1rem
-    fontWeight: 400
-    lineHeight: 1.45
-  name:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: clamp(2.25rem, 6vw, 3rem)
-    fontWeight: 600
-    lineHeight: 1.1
-    letterSpacing: -0.03em
-  tagline:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 1rem
-    fontWeight: 400
-    lineHeight: 1.5
-  section-label:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 0.8125rem
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.08em
-  card-title:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 1.0625rem
-    fontWeight: 600
-    lineHeight: 1.3
-    letterSpacing: -0.02em
-  card-body:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 0.9375rem
-    fontWeight: 400
-    lineHeight: 1.5
-  control-label:
-    fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
-    fontSize: 0.75rem
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.04em
+body:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 1rem
+fontWeight: 400
+lineHeight: 1.45
+name:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: clamp(2.25rem, 6vw, 3rem)
+fontWeight: 600
+lineHeight: 1.1
+letterSpacing: -0.03em
+tagline:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 1rem
+fontWeight: 400
+lineHeight: 1.5
+section-label:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 0.8125rem
+fontWeight: 600
+lineHeight: 1.2
+letterSpacing: 0.08em
+card-title:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 1.0625rem
+fontWeight: 600
+lineHeight: 1.3
+letterSpacing: -0.02em
+card-body:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 0.9375rem
+fontWeight: 400
+lineHeight: 1.5
+control-label:
+fontFamily: Sora, Avenir Next, Segoe UI, sans-serif
+fontSize: 0.75rem
+fontWeight: 600
+lineHeight: 1.2
+letterSpacing: 0.04em
 rounded:
-  md: 0.5rem
-  full: 9999px
+md: 0.5rem
+full: 9999px
 spacing:
-  "1": 0.25rem
-  "2": 0.5rem
-  "3": 0.75rem
-  "4": 1rem
-  "5": 1.5rem
-  "6": 2rem
-  "7": 3rem
-  "8": 4.5rem
-  max-width: 72rem
+"1": 0.25rem
+"2": 0.5rem
+"3": 0.75rem
+"4": 1rem
+"5": 1.5rem
+"6": 2rem
+"7": 3rem
+"8": 4.5rem
+max-width: 72rem
 motion:
-  fade-up-duration: 420ms
-  fade-up-easing: ease
-  theme-transition: 180ms
-  control-transition: 160ms
-  delay-social: 60ms
-  delay-projects: 120ms
-  delay-articles: 180ms
-  delay-footer: 240ms
+fade-up-duration: 420ms
+fade-up-easing: ease
+theme-transition: 180ms
+control-transition: 160ms
+delay-social: 60ms
+delay-projects: 120ms
+delay-articles: 180ms
+delay-footer: 240ms
 components:
-  theme-toggle:
-    backgroundColor: transparent
-    textColor: "{colors.fg}"
-    borderColor: "{colors.border}"
-    rounded: "{rounded.full}"
-    size: 2.25rem
-  theme-toggle-hover:
-    backgroundColor: "{colors.hover}"
-  project-card:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.fg}"
-    borderColor: "{colors.border}"
-    rounded: "{rounded.md}"
-    padding: "{spacing.5}"
-  project-card-hover:
-    borderColor: "{colors.muted}"
-  sort-group:
-    borderColor: "{colors.border}"
-    rounded: "{rounded.full}"
-  sort-button:
-    textColor: "{colors.muted}"
-    typography: "{typography.control-label}"
-    padding: 0.4rem 0.75rem
-  sort-button-active:
-    textColor: "{colors.fg}"
-    backgroundColor: "{colors.hover}"
-  language-filter:
-    textColor: "{colors.muted}"
-    borderColor: "{colors.border}"
-    typography: "{typography.control-label}"
-    rounded: "{rounded.full}"
-    padding: 0.35rem 0.75rem
-  language-filter-active:
-    textColor: "{colors.fg}"
-    backgroundColor: "{colors.hover}"
-    borderColor: "{colors.muted}"
-  section-count-badge:
-    textColor: "{colors.muted}"
-    borderColor: "{colors.border}"
-    typography: "{typography.control-label}"
-    rounded: "{rounded.full}"
-    padding: 0.2rem 0.5rem
-  nav-button:
-    backgroundColor: transparent
-    textColor: "{colors.fg}"
-    borderColor: "{colors.border}"
-    rounded: "{rounded.full}"
-    size: 2.25rem
-  topic-chip:
-    backgroundColor: "{colors.hover}"
-    textColor: "{colors.muted}"
-    rounded: "{rounded.full}"
-  social-link:
-    textColor: "{colors.fg}"
-    typography: "{typography.body}"
+theme-toggle:
+backgroundColor: transparent
+textColor: "{colors.fg}"
+borderColor: "{colors.border}"
+rounded: "{rounded.full}"
+size: 2.25rem
+theme-toggle-hover:
+backgroundColor: "{colors.hover}"
+project-card:
+backgroundColor: "{colors.surface}"
+textColor: "{colors.fg}"
+borderColor: "{colors.border}"
+rounded: "{rounded.md}"
+padding: "{spacing.5}"
+project-card-hover:
+borderColor: "{colors.muted}"
+sort-group:
+borderColor: "{colors.border}"
+rounded: "{rounded.full}"
+sort-button:
+textColor: "{colors.muted}"
+typography: "{typography.control-label}"
+padding: 0.4rem 0.75rem
+sort-button-active:
+textColor: "{colors.fg}"
+backgroundColor: "{colors.hover}"
+language-filter:
+textColor: "{colors.muted}"
+borderColor: "{colors.border}"
+typography: "{typography.control-label}"
+rounded: "{rounded.full}"
+padding: 0.35rem 0.75rem
+language-filter-active:
+textColor: "{colors.fg}"
+backgroundColor: "{colors.hover}"
+borderColor: "{colors.muted}"
+section-count-badge:
+textColor: "{colors.muted}"
+borderColor: "{colors.border}"
+typography: "{typography.control-label}"
+rounded: "{rounded.full}"
+padding: 0.2rem 0.5rem
+nav-button:
+backgroundColor: transparent
+textColor: "{colors.fg}"
+borderColor: "{colors.border}"
+rounded: "{rounded.full}"
+size: 2.25rem
+topic-chip:
+backgroundColor: "{colors.hover}"
+textColor: "{colors.muted}"
+rounded: "{rounded.full}"
+social-link:
+textColor: "{colors.fg}"
+typography: "{typography.body}"
 ---
 
 # Portfolio
@@ -159,15 +160,15 @@ Component styles use CSS Modules and `var(--…)` references.
 
 One neutral scale, remapped per theme. There is no saturated brand accent today.
 
-| Role | CSS variable | Dark | Light |
-| ---- | ------------ | ---- | ----- |
-| Page background | `--color-bg` | `#0a0a0a` | `#fafafa` |
-| Body text | `--color-fg` | `#f5f5f5` | `#0a0a0a` |
-| Secondary text | `--color-muted` | `#a3a3a3` | `#525252` |
-| Borders | `--color-border` | `#262626` | `#e5e5e5` |
+| Role             | CSS variable      | Dark      | Light     |
+| ---------------- | ----------------- | --------- | --------- |
+| Page background  | `--color-bg`      | `#0a0a0a` | `#fafafa` |
+| Body text        | `--color-fg`      | `#f5f5f5` | `#0a0a0a` |
+| Secondary text   | `--color-muted`   | `#a3a3a3` | `#525252` |
+| Borders          | `--color-border`  | `#262626` | `#e5e5e5` |
 | Elevated surface | `--color-surface` | `#111111` | `#ffffff` |
-| Hover wash | `--color-hover` | `#1a1a1a` | `#f0f0f0` |
-| Focus ring | `--color-focus` | `#e5e5e5` | `#171717` |
+| Hover wash       | `--color-hover`   | `#1a1a1a` | `#f0f0f0` |
+| Focus ring       | `--color-focus`   | `#e5e5e5` | `#171717` |
 
 - **Ink hierarchy:** `fg` for primary content; `muted` for taglines, section
   labels, descriptions, and idle controls.
