@@ -103,21 +103,21 @@ flowchart TD
 
 Workspace packages: `apps/*` only. The product UI is `web`.
 
-| Area | Role |
-| ---- | ---- |
-| `src/index.tsx` | Entry; inject theme concretes |
-| `src/App.tsx` | Composition root |
-| `src/pages/Home/` | Single page + page-local sections |
-| `src/components/core/` | Shared leaf UI (`ThemeToggle`) |
-| `src/components/layouts/` | Page shell (`MainLayout`) |
-| `src/contexts/` | `ThemeProvider` |
-| `src/hooks/` | Shared hooks (`useTheme`) |
-| `src/constants/` | Portfolio copy and channel re-exports |
-| `src/assets/` | `usernames.json` and generated data |
-| `src/utils/` | Theme adapters, parse/assert helpers |
-| `src/types/` | Shared portfolio and theme types |
-| `src/styles/global.css` | CSS variables, base styles, reduced-motion |
-| `scripts/` | Build-time fetchers |
+| Area                      | Role                                       |
+| ------------------------- | ------------------------------------------ |
+| `src/index.tsx`           | Entry; inject theme concretes              |
+| `src/App.tsx`             | Composition root                           |
+| `src/pages/Home/`         | Single page + page-local sections          |
+| `src/components/core/`    | Shared leaf UI (`ThemeToggle`)             |
+| `src/components/layouts/` | Page shell (`MainLayout`)                  |
+| `src/contexts/`           | `ThemeProvider`                            |
+| `src/hooks/`              | Shared hooks (`useTheme`)                  |
+| `src/constants/`          | Portfolio copy and channel re-exports      |
+| `src/assets/`             | `usernames.json` and generated data        |
+| `src/utils/`              | Theme adapters, parse/assert helpers       |
+| `src/types/`              | Shared portfolio and theme types           |
+| `src/styles/global.css`   | CSS variables, base styles, reduced-motion |
+| `scripts/`                | Build-time fetchers                        |
 
 Empty `patterns/`, `containers/`, `routes/`, `services/`, `stores/`, and `i18n/` folders are intentionally absent until needed.
 
@@ -154,26 +154,26 @@ Components use `var(--…)` and CSS Modules.
 
 One route: Home. Sections under `pages/Home/components/`:
 
-| Section | Role |
-| ------- | ---- |
-| `HeroSection` | Name and tagline |
-| `SocialLinks` | Channel links and icons |
-| `ProjectsSection` | Sorted horizontal carousel of GitHub projects |
-| `ProjectCard` | Project card + topic overflow |
-| `ArticlesSection` / `ArticleItem` | Substack article list |
-| `SiteFooter` | Footer |
+| Section                           | Role                                          |
+| --------------------------------- | --------------------------------------------- |
+| `HeroSection`                     | Name and tagline                              |
+| `SocialLinks`                     | Channel links and icons                       |
+| `ProjectsSection`                 | Sorted horizontal carousel of GitHub projects |
+| `ProjectCard`                     | Project card + topic overflow                 |
+| `ArticlesSection` / `ArticleItem` | Substack article list                         |
+| `SiteFooter`                      | Footer                                        |
 
 Projects and articles sections gate on non-empty parsed lists.
 Carousel scroll and sort helpers colocate with `ProjectsSection`.
 
 ## Tooling and agent layout
 
-| Concern | Mechanism |
-| ------- | --------- |
-| Format / lint | Biome |
-| React diagnostics | React Doctor (`pnpm run doctor*`) |
-| Typecheck | `pnpm run typecheck` |
-| CI | Lint (fetch + Biome + lockfile + React Doctor), typecheck, audit |
+| Concern           | Mechanism                                                        |
+| ----------------- | ---------------------------------------------------------------- |
+| Format / lint     | Biome                                                            |
+| React diagnostics | React Doctor (`pnpm run doctor*`)                                |
+| Typecheck         | `pnpm run typecheck`                                             |
+| CI                | Lint (fetch + Biome + lockfile + React Doctor), typecheck, audit |
 
 Agent support lives under [`.agents/`](../):
 

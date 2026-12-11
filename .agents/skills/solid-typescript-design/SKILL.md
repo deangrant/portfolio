@@ -1,16 +1,17 @@
 ---
+
 name: solid-typescript-design
 description: >-
-  Apply SOLID design principles when writing, refactoring, or reviewing
-  TypeScript modules, classes, interfaces, and services. Use when designing
-  maintainable architecture, splitting responsibilities, extending behavior
-  without modification, fixing inheritance contracts, segregating interfaces,
-  injecting dependencies, or addressing code smells in TypeScript.
+Apply SOLID design principles when writing, refactoring, or reviewing
+TypeScript modules, classes, interfaces, and services. Use when designing
+maintainable architecture, splitting responsibilities, extending behavior
+without modification, fixing inheritance contracts, segregating interfaces,
+injecting dependencies, or addressing code smells in TypeScript.
 trigger: >-
-  SOLID, SRP, OCP, LSP, ISP, DIP, Single Responsibility, Open Closed,
-  Liskov Substitution, Interface Segregation, Dependency Inversion,
-  dependency injection, constructor injection, TypeScript design,
-  maintainable architecture, code smells, strategy pattern, role interface
+SOLID, SRP, OCP, LSP, ISP, DIP, Single Responsibility, Open Closed,
+Liskov Substitution, Interface Segregation, Dependency Inversion,
+dependency injection, constructor injection, TypeScript design,
+maintainable architecture, code smells, strategy pattern, role interface
 ---
 
 # SOLID TypeScript Design
@@ -23,12 +24,12 @@ idioms: [reference.md](reference.md).
 
 Keywords in this document:
 
-| Keyword | Meaning |
-| --- | --- |
-| **must** | Required. Do not deviate. |
-| **must not** | Forbidden. |
-| **should** | Strongly preferred unless a reviewer agrees otherwise. |
-| **may** | Optional. |
+| Keyword      | Meaning                                                |
+| ------------ | ------------------------------------------------------ |
+| **must**     | Required. Do not deviate.                              |
+| **must not** | Forbidden.                                             |
+| **should**   | Strongly preferred unless a reviewer agrees otherwise. |
+| **may**      | Optional.                                              |
 
 ---
 
@@ -104,7 +105,7 @@ breaking callers that rely on the base contract.
   subtypes) over a base that promises behavior only some subtypes can provide.
 
 **Smell → fix:** `Penguin extends Bird` with `fly()` throwing → split flying /
-  non-flying capabilities, or use a shared `move()` contract both can meet.
+non-flying capabilities, or use a shared `move()` contract both can meet.
 
 ---
 
@@ -174,7 +175,7 @@ When designing or reviewing TypeScript structure:
 
 - [ ] Each new/changed type has one clear reason to change?
 - [ ] Side effects (mail, logging, persistence) are not jammed into unrelated
-  domain types?
+      domain types?
 
 **OCP**
 
