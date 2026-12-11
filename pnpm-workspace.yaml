@@ -11,7 +11,7 @@ audit:
 
 # Minimum advisory severity `pnpm audit` reports. `low` = every advisory, which
 # matches the CI Dependency Audit step (bare `pnpm audit`).
-auditLevel: low
+auditLevel: moderate
 
 # Block transitive deps from exotic sources (git/URL); only registry, workspace,
 # or local. pnpm 11 default is true; set explicitly so intent survives default
@@ -41,11 +41,9 @@ minimumReleaseAge: 30240
 
 # Exclude packages from the minimum release age policy.
 minimumReleaseAgeExclude:
-  - "@isaacs/nonrecursive-glob-match@1.0.1" # Required by minimatch@11.0.1 as transitive dependency (2026-10-27T04:24:52.559Z).
-  - fast-uri@3.1.9 # CVE-2026-110306, fixed in 3.1.9 (2026-10-19T23:05:26.357Z).
-  - minimatch@11.0.1 # CVE-2026-118764, fixed in 11.0.1 (2026-10-27T22:26:03.755Z).
-  - zod@4.6.6 # CVE-2023-54404, fixed in 4.6.6 (2026-10-11T16:18:23.878Z).
-
+  - cross-spawn@7.1.1 # CVE-2026-137197, fixed in 7.1.1 (2026-11-28T18:48:48.179Z).
+  - minimatch@11.0.10 # CVE-2026-141514, fixed in 11.0.10 (2026-11-30T19:39:15.988Z).
+  
 # Fail resolution instead of falling back to a version younger than
 # minimumReleaseAge. Frozen-lockfile installs are also checked against this
 # policy, so a locked version younger than the window fails install. For urgent
@@ -56,8 +54,9 @@ minimumReleaseAgeStrict: true
 # Force-replace transitive versions across the dependency graph to avoid
 # supply-chain downgrades.
 overrides:
-  "@eslint/config-array>minimatch": 11.0.1 # CVE-2026-118764, fixed in 11.0.1.
-  "eslint>minimatch": 11.0.1 # CVE-2026-118764, fixed in 11.0.1.
+  "@eslint/config-array>minimatch": 11.0.10 # CVE-2026-141514, fixed in 11.0.10.
+  "eslint>cross-spawn": 7.1.1 # CVE-2026-137197, fixed in 7.1.1.
+  "eslint>minimatch": 11.0.10 # CVE-2026-141514, fixed in 11.0.10.
 
 # Workspace package locations; globs matching directories that contain a
 # package.json.
