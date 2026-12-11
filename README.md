@@ -36,34 +36,34 @@ pnpm dev
 
 Optional environment variables for the fetch scripts:
 
-| Variable | Purpose |
-| --- | --- |
-| `GITHUB_TOKEN` | Higher GitHub API rate limits |
-| `GITHUB_USERNAME` | Override GitHub username from `usernames.json` |
+| Variable            | Purpose                                          |
+| ------------------- | ------------------------------------------------ |
+| `GITHUB_TOKEN`      | Higher GitHub API rate limits                    |
+| `GITHUB_USERNAME`   | Override GitHub username from `usernames.json`   |
 | `SUBSTACK_USERNAME` | Override Substack username from `usernames.json` |
 
 ## Scripts
 
-| Script | Description |
-| --- | --- |
-| `pnpm dev` | Fetch data + Vite dev server |
-| `pnpm build` | Fetch data + typecheck + production build |
-| `pnpm preview` | Preview the production build |
-| `pnpm run typecheck` | TypeScript check for `web` |
-| `pnpm check` | Biome format + lint check |
-| `pnpm exec biome ci` | Biome in CI mode |
-| `pnpm --filter web fetch:projects` | Refresh GitHub projects JSON |
-| `pnpm --filter web fetch:articles` | Refresh Substack articles JSON |
+| Script                             | Description                               |
+| ---------------------------------- | ----------------------------------------- |
+| `pnpm dev`                         | Fetch data + Vite dev server              |
+| `pnpm build`                       | Fetch data + typecheck + production build |
+| `pnpm preview`                     | Preview the production build              |
+| `pnpm run typecheck`               | TypeScript check for `web`                |
+| `pnpm check`                       | Biome format + lint check                 |
+| `pnpm exec biome ci`               | Biome in CI mode                          |
+| `pnpm --filter web fetch:projects` | Refresh GitHub projects JSON              |
+| `pnpm --filter web fetch:articles` | Refresh Substack articles JSON            |
 
 ## Repository layout
 
-| Path | Role |
-| --- | --- |
-| [`apps/web`](apps/web) | Portfolio UI |
-| [`AGENTS.md`](AGENTS.md) | Entrypoint for coding agents |
-| [`.agents/docs/ARCHITECTURE.md`](.agents/docs/ARCHITECTURE.md) | System architecture |
-| [`.agents/docs/DESIGN.md`](.agents/docs/DESIGN.md) | Visual design system |
-| [`.agents/`](.agents/) | Rules, commands, hooks, and skills |
+| Path                                                           | Role                               |
+| -------------------------------------------------------------- | ---------------------------------- |
+| [`apps/web`](apps/web)                                         | Portfolio UI                       |
+| [`AGENTS.md`](AGENTS.md)                                       | Entrypoint for coding agents       |
+| [`.agents/docs/ARCHITECTURE.md`](.agents/docs/ARCHITECTURE.md) | System architecture                |
+| [`.agents/docs/DESIGN.md`](.agents/docs/DESIGN.md)             | Visual design system               |
+| [`.agents/`](.agents/)                                         | Rules, commands, hooks, and skills |
 
 Agents should start at [`AGENTS.md`](AGENTS.md).
 

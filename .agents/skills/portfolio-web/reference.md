@@ -2,17 +2,17 @@
 
 ## Important paths
 
-| Path | Role |
-| --- | --- |
-| `apps/web/src/index.tsx` | DOM mount; theme factory injection |
-| `apps/web/src/App.tsx` | Composition root props → providers |
-| `apps/web/src/pages/Home/index.tsx` | Parses generated JSON; gates empty sections |
-| `apps/web/src/assets/usernames.json` | GitHub / LinkedIn / Substack / X handles |
-| `apps/web/src/assets/data/*.generated.json` | Build-time project/article lists |
-| `apps/web/scripts/fetch-github-projects.mjs` | GitHub API → projects JSON |
-| `apps/web/scripts/fetch-substack-articles.mjs` | Substack RSS via curl → articles JSON |
-| `apps/web/src/utils/assertGeneratedPortfolioData.mjs` | Shared shape validation |
-| `apps/web/src/styles/global.css` | Theme tokens + reduced-motion `fade-up` |
+| Path                                                  | Role                                        |
+| ----------------------------------------------------- | ------------------------------------------- |
+| `apps/web/src/index.tsx`                              | DOM mount; theme factory injection          |
+| `apps/web/src/App.tsx`                                | Composition root props → providers          |
+| `apps/web/src/pages/Home/index.tsx`                   | Parses generated JSON; gates empty sections |
+| `apps/web/src/assets/usernames.json`                  | GitHub / LinkedIn / Substack / X handles    |
+| `apps/web/src/assets/data/*.generated.json`           | Build-time project/article lists            |
+| `apps/web/scripts/fetch-github-projects.mjs`          | GitHub API → projects JSON                  |
+| `apps/web/scripts/fetch-substack-articles.mjs`        | Substack RSS via curl → articles JSON       |
+| `apps/web/src/utils/assertGeneratedPortfolioData.mjs` | Shared shape validation                     |
+| `apps/web/src/styles/global.css`                      | Theme tokens + reduced-motion `fade-up`     |
 
 ## Fetch behavior
 
